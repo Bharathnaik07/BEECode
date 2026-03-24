@@ -1,0 +1,31 @@
+# Ignore environment files containing secrets
+backend/.env
+
+# Python venv
+backend/.venv/
+
+# Node modules
+frontend/node_modules/
+
+# Ignore environment files containing secrets
+backend/.env
+
+# Python venv
+backend/.venv/
+
+# Node modules
+frontend/node_modules/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Database files
+*.db
+
+# Logs
+*.log
+
+# Build folders
+dist/
+build/
